@@ -1,4 +1,4 @@
-# fyp
+# Expense Tracker Apps
 
 A new Flutter project.
 
