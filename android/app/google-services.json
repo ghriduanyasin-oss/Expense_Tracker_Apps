@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "331094309385",
+    "project_id": "fyp-apps-rsp",
+    "storage_bucket": "fyp-apps-rsp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:331094309385:android:2f8f202af6fc4dd6b756d8",
+        "android_client_info": {
+          "package_name": "com.example.fyp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKjIR1jgu3J_BOoFMEJX3KL9VRw8woUNg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:331094309385:android:887e3a95c9c12d58b756d8",
+        "android_client_info": {
+          "package_name": "com.example.mmapps"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKjIR1jgu3J_BOoFMEJX3KL9VRw8woUNg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:331094309385:android:2a6d8cd3133a5806b756d8",
+        "android_client_info": {
+          "package_name": "com.riduan.fyp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKjIR1jgu3J_BOoFMEJX3KL9VRw8woUNg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
