@@ -44,11 +44,18 @@ static final empty = Category(
   color: 0
   );
 
+// 1.  constant map: codePoint → material icon
+static const _materialIconMap = <int, IconData>{
+  0xe06c: Icons.category,          // default icon
+  0xe0d0: Icons.shopping_cart,     // example: shopping
+  0xe56c: Icons.fastfood,          // example: food
+  0xe531: Icons.directions_car,    // example: transport
+  // add any other codePoints you store in Firestore
+};
+
+// 2.  safe getter
 IconData getIconData() {
-    return IconData(
-      icon, fontFamily: 'MaterialIcons',
-   // Assuming you're using the FontAwesome package
-    );
+  return _materialIconMap[icon] ?? Icons.category;   // always constant
 }
 // CategoryEntities toEntiti() {
 //   return CategoryEntities(
